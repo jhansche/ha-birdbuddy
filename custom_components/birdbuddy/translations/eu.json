@@ -1,0 +1,81 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Gailua dagoeneko konfiguratuta dago"
+    },
+    "error": {
+      "cannot_connect": "Ezin izan da konektatu",
+      "invalid_auth": "Autentifikazio baliogabea"
+    },
+    "step": {
+      "user": {
+        "data": {
+          "email": "Helbide elektronikoa",
+          "password": "Pasahitza"
+        },
+        "title": "Sartu Bird Buddy-ko saioa hasteko kredentzialak"
+      }
+    }
+  },
+  "device_automation": {
+    "trigger_type": {
+      "new_postcard": "Postal berri bat prest dago"
+    }
+  },
+  "entity": {
+    "select": {
+      "power_profile": {
+        "state": {
+          "frenzy_mode": "Frenesi modua",
+          "ultra_frenzy_mode": "Ultra frenesi modua",
+          "standard_mode": "Modu estandarra",
+          "power_saver_mode": "Energia aurrezteko modua"
+        }
+      },
+      "metric_state": {
+        "state": {
+          "high": "Altua",
+          "low": "Baxua",
+          "medium": "Ertaina"
+        }
+      }
+    },
+    "sensor": {
+      "feeder_state": {
+        "state": {
+          "deep_sleep": "Lotan",
+          "factory_reset": "Fabrikako ezarpenak berrezarrita",
+          "firmware_update": "Firmwarea eguneratzen",
+          "off_grid": "Saretik kanpo",
+          "offline": "Lineaz kanpo",
+          "online": "Linean",
+          "out_of_feeder": "Jantokitik kanpo",
+          "pending_factory_reset": "Fabrikako ezarpenak berrezartzeko zain",
+          "pending_removal": "Kentzeko zain",
+          "ready_to_stream": "Prest",
+          "streaming": "Transmititzen",
+          "taking_postcards": "Postalak ateratzen",
+          "unknown": "Ezezaguna"
+        }
+      },
+      "metric_state": {
+        "state": {
+          "high": "Altua",
+          "low": "Baxua",
+          "medium": "Ertaina"
+        }
+      }
+    },
+    "switch": {
+      "audio_enabled": {
+        "name": "Audioa gaituta"
+      }
+    }
+  },
+  "issues": {
+    "legacy_postcard_event": {
+      "description": "Automatizazio edo script bat oraindik `{legacy_event}` gertaerarekin abiarazten da, eta integrazio honek gertaera hori `{event}` gertaerarekin ordeztu du. Eguneratu abiarazle horiek `{event}` erabiltzeko; haren datuek `postcard_id`, `feeder_id`, `species` eta `media` dituzte. \"Postal berri bat prest dago\" gailu-abiarazlean oinarritutako automatizazioek funtzionatzen jarraitzen dute, eta ez dute aldaketarik behar.",
+      "title": "Automatizazio batek izena aldatu zaion Bird Buddy gertaera bat erabiltzen du"
+    }
+  }
+}
