@@ -1,0 +1,81 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Cihaz zaten yapılandırılmış"
+        },
+        "error": {
+            "cannot_connect": "Bağlanılamadı",
+            "invalid_auth": "Geçersiz kimlik doğrulama"
+        },
+        "step": {
+            "user": {
+                "data": {
+                    "email": "E-posta",
+                    "password": "Parola"
+                },
+                "title": "Bird Buddy oturum açma bilgilerinizi girin"
+            }
+        }
+    },
+    "device_automation": {
+        "trigger_type": {
+            "new_postcard": "Yeni bir kartpostal hazır"
+        }
+    },
+    "entity": {
+        "select": {
+            "power_profile": {
+                "state": {
+                    "frenzy_mode": "Yoğun Mod",
+                    "ultra_frenzy_mode": "Ultra Yoğun Mod",
+                    "standard_mode": "Standart Mod",
+                    "power_saver_mode": "Güç Tasarrufu Modu"
+                }
+            },
+            "metric_state": {
+                "state": {
+                    "high": "Yüksek",
+                    "low": "Düşük",
+                    "medium": "Orta"
+                }
+            }
+        },
+        "sensor": {
+            "feeder_state": {
+                "state": {
+                    "deep_sleep": "Uykuda",
+                    "factory_reset": "Fabrika ayarlarına sıfırla",
+                    "firmware_update": "Yazılım güncelleniyor",
+                    "off_grid": "Şebekeden bağımsız",
+                    "offline": "Çevrimdışı",
+                    "online": "Çevrimiçi",
+                    "out_of_feeder": "Yemlik dışında",
+                    "pending_factory_reset": "Fabrika sıfırlaması bekleniyor",
+                    "pending_removal": "Kaldırılması bekleniyor",
+                    "ready_to_stream": "Hazır",
+                    "streaming": "Yayın yapılıyor",
+                    "taking_postcards": "Kartpostal çekiliyor",
+                    "unknown": "Bilinmiyor"
+                }
+            },
+            "metric_state": {
+                "state": {
+                    "high": "Yüksek",
+                    "low": "Düşük",
+                    "medium": "Orta"
+                }
+            }
+        },
+        "switch": {
+            "audio_enabled": {
+                "name": "Ses Etkin"
+            }
+        }
+    },
+    "issues": {
+        "legacy_postcard_event": {
+            "description": "Bir otomasyon veya betik hâlâ bu entegrasyonun `{event}` ile değiştirdiği `{legacy_event}` olayıyla tetikleniyor. Bu tetikleyicileri, veri yükünde `postcard_id`, `feeder_id`, `species` ve `media` alanlarını taşıyan `{event}` olarak güncelleyin. \"Yeni bir kartpostal hazır\" cihaz tetikleyicisiyle oluşturulan otomasyonlar çalışmaya devam eder ve değişiklik gerektirmez.",
+            "title": "Otomasyon yeniden adlandırılmış bir Bird Buddy olayını kullanıyor"
+        }
+    }
+}
