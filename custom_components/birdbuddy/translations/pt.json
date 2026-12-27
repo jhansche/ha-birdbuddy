@@ -1,0 +1,81 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "O dispositivo já está configurado"
+        },
+        "error": {
+            "cannot_connect": "Falha ao ligar",
+            "invalid_auth": "Autenticação inválida"
+        },
+        "step": {
+            "user": {
+                "data": {
+                    "email": "Email",
+                    "password": "Palavra-passe"
+                },
+                "title": "Preenche as tuas credenciais de acesso ao Bird Buddy"
+            }
+        }
+    },
+    "device_automation": {
+        "trigger_type": {
+            "new_postcard": "Há um novo postal pronto"
+        }
+    },
+    "entity": {
+        "select": {
+            "power_profile": {
+                "state": {
+                    "frenzy_mode": "Modo Frenesim",
+                    "ultra_frenzy_mode": "Modo Ultra Frenesim",
+                    "standard_mode": "Modo normal",
+                    "power_saver_mode": "Modo de poupança de energia"
+                }
+            },
+            "metric_state": {
+                "state": {
+                    "high": "Alta",
+                    "low": "Baixa",
+                    "medium": "Média"
+                }
+            }
+        },
+        "sensor": {
+            "feeder_state": {
+                "state": {
+                    "deep_sleep": "A dormir",
+                    "factory_reset": "Repor as definições de fábrica",
+                    "firmware_update": "A atualizar o firmware",
+                    "off_grid": "Fora da rede",
+                    "offline": "Offline",
+                    "online": "Online",
+                    "out_of_feeder": "Fora do comedouro",
+                    "pending_factory_reset": "Reposição de fábrica pendente",
+                    "pending_removal": "Remoção pendente",
+                    "ready_to_stream": "Pronto",
+                    "streaming": "A transmitir",
+                    "taking_postcards": "A tirar postais",
+                    "unknown": "Desconhecido"
+                }
+            },
+            "metric_state": {
+                "state": {
+                    "high": "Alta",
+                    "low": "Baixa",
+                    "medium": "Média"
+                }
+            }
+        },
+        "switch": {
+            "audio_enabled": {
+                "name": "Áudio ativado"
+            }
+        }
+    },
+    "issues": {
+        "legacy_postcard_event": {
+            "description": "Uma automatização ou um script ainda é acionado por `{legacy_event}`, que esta integração substituiu por `{event}`. Atualiza esses acionadores para `{event}`, cujos dados incluem `postcard_id`, `feeder_id`, `species` e `media`. As automatizações criadas com o acionador de dispositivo \"Há um novo postal pronto\" continuam a funcionar e não precisam de alterações.",
+            "title": "Uma automatização usa um evento do Bird Buddy que mudou de nome"
+        }
+    }
+}
